@@ -56,7 +56,7 @@ the fix is route-based locales (`/[locale]/...`), which is a bigger lift.
 
 | Variable | Required | Purpose |
 |---|---|---|
-| `CONTACT_FORM_ENDPOINT` | Yes, for the contact form to deliver messages | A JSON-accepting webhook URL (e.g. a Formspree endpoint) that `/api/contact` forwards `{name, email, message}` to. **Without it, the contact form returns a clear error instead of silently dropping messages.** |
+| `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` | Yes, for the contact form to deliver messages | Web3Forms access key for rescuechurchny@gmail.com (create or reset it at https://web3forms.com). The `/media` contact form posts straight from the browser to Web3Forms, which emails the church inbox. Web3Forms blocks server-side submissions on its free plan, and the key is designed to be public. It is inlined at build time, so redeploy after changing it. **Without it, the form shows an error instead of silently dropping messages.** |
 
 The home page newsletter signup currently posts to a placeholder Formspree
 URL (`https://formspree.io/f/your-form-id` in `src/app/page.tsx`) — swap
