@@ -13,7 +13,10 @@ import type { Locale } from "@/lib/i18n/types";
  * card. Month changes slide/fade via AnimatePresence (reduced-motion safe).
  */
 
-const isoToday = new Date().toISOString().slice(0, 10);
+// Local calendar date (not UTC): toISOString() rolls over to tomorrow after
+// 7 PM in New York, which would hide same-evening events and mis-mark "today".
+const now = new Date();
+const isoToday = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
 
 function ymd(year: number, month: number, day: number) {
   return `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
