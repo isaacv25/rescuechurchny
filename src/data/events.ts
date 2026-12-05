@@ -41,6 +41,10 @@
  *   rizpas-mujeres-2026    Rizpas — Mujeres en Clamor (women's prayer)  Fri Sep 4, 7PM
  *                          flyer: 9-4-26_esp (Spanish only; EN viewers fall back)
  *                          // REVIEW: flyer has a typo "MUJERERES"; title corrected to "Mujeres".
+ *   family-conference-2026 Family Conference "And All Were Saved"  Sat Dec 5, 7PM
+ *                          flyer: 12-5-26 (shared/EN). Acts 16:31.
+ *   water-baptism-2026-12  Water Baptism Service  Sun Dec 6, 1PM
+ *                          flyer: 12-6-26 (shared/EN)
  * ─────────────────────────────────────────────────────────────────────────
  */
 
@@ -147,6 +151,36 @@ export const events: ChurchEvent[] = [
       "Una noche de mujeres en oración y clamor a Dios. \"Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas que tú no conoces.\" (Jeremías 33:3)",
     tags: ["women", "prayer"],
     flyerImageES: "/events/opt/9-4-26_esp.webp",
+  },
+  {
+    id: "family-conference-2026",
+    date: "2026-12-05",
+    titleEN: "Family Conference — And All Were Saved",
+    titleES: "Conferencia Familiar — Y Todos Fueron Salvos",
+    timeEN: "7:00 PM",
+    timeES: "7:00 PM",
+    location: "182 Park Avenue, Staten Island, NY 10302",
+    descriptionEN:
+      "\"Believe in the Lord Jesus Christ, and you will be saved, you and your household.\" (Acts 16:31) Don't miss this time of salvation and new life for your family. Water baptism follows on Sunday, December 6.",
+    descriptionES:
+      "\"Cree en el Señor Jesucristo, y serás salvo, tú y tu casa.\" (Hechos 16:31) No te pierdas este tiempo de salvación y nueva vida para tu familia. El domingo 6 de diciembre tendremos bautismos.",
+    tags: ["family", "conference", "salvation"],
+    flyerImageEN: "/events/opt/12-5-26.webp",
+  },
+  {
+    id: "water-baptism-2026-12",
+    date: "2026-12-06",
+    titleEN: "Water Baptism Service",
+    titleES: "Servicio de Bautismo en Agua",
+    timeEN: "1:00 PM",
+    timeES: "1:00 PM",
+    location: "182 Park Avenue, Staten Island, NY 10302",
+    descriptionEN:
+      "Come and get your healing... A special Sunday service of water baptism, following the Family Conference.",
+    descriptionES:
+      "Ven y recibe tu sanidad... Un servicio especial de domingo con bautismos en agua, después de la Conferencia Familiar.",
+    tags: ["baptism", "worship", "family"],
+    flyerImageEN: "/events/opt/12-6-26.webp",
   },
 ];
 
