@@ -10,6 +10,18 @@ lightbox — all merged to `main`.)
 
 ---
 
+## Contact form: Web3Forms delivery (December 5, 2026)
+
+- The `/media` contact form now posts directly from the browser to
+  Web3Forms (`https://api.web3forms.com/submit`), which emails
+  rescuechurchny@gmail.com. Web3Forms blocks server-side proxying on its
+  free plan, so the old `/api/contact` route was removed.
+- New env var `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` (public by design, inlined at
+  build time) replaces `CONTACT_FORM_ENDPOINT`.
+- Added a hidden `botcheck` honeypot, length limits, client-side validation,
+  and bilingual error text for every failure (missing key, rejected or
+  failed request).
+
 ## Verse of the Day: PDF source alignment (August 1, 2026)
 
 - Re-sourced all original 118 verses directly from the site's hosted
